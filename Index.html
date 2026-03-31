@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saksham Travels - Premium Varanasi Travel</title>
+    
+    <!-- Fonts & Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        .font-display { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+        
+        @keyframes reveal-up {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-reveal-up { animation: reveal-up 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+        
+        @keyframes zoom {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+        .animate-zoom { animation: zoom 30s infinite alternate; }
+
+        /* Custom Scrollbar for Premium Feel */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #121212; }
+        ::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-[#FAF9F6] text-[#1A1A1A] font-sans selection:bg-[#D4AF37] selection:text-white overflow-x-hidden">
+
+    <!-- Header Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-700 py-8 text-white bg-transparent">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex flex-col cursor-pointer" onclick="window.scrollTo(0,0)">
+                <span class="text-2xl font-display font-bold tracking-tight">SAKSHAM <span class="text-[#D4AF37]">TRAVELS</span></span>
+                <span class="text-[10px] tracking-[0.4em] uppercase opacity-70">Varanasi Excellence</span>
+            </div>
+
+            <div class="hidden lg:flex space-x-12 text-[11px] font-medium uppercase tracking-[0.2em]">
+                <a href="#ghats" class="hover:text-[#D4AF37] transition-colors">Ghats</a>
+                <a href="#fleet" class="hover:text-[#D4AF37] transition-colors">Fleet</a>
+                <a href="#contact" class="hover:text-[#D4AF37] transition-colors">Contact</a>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="https://wa.me/917266010969" class="bg-white text-black px-8 py-3 rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-[#D4AF37] hover:text-white transition-all">Reserve</a>
+            </div>
+
+            <button class="lg:hidden" onclick="toggleMenu()">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] hidden flex-col items-center justify-center space-y-8">
+        <button onclick="toggleMenu()" class="absolute top-8 right-8"><i data-lucide="x" class="w-8 h-8"></i></button>
+        <a href="#ghats" onclick="toggleMenu()" class="text-4xl font-display text-black">Ghats</a>
+        <a href="#fleet" onclick="toggleMenu()" class="text-4xl font-display text-black">Fleet</a>
+        <a href="#contact" onclick="toggleMenu()" class="text-4xl font-display text-black">Contact</a>
+        <a href="https://wa.me/917266010969" class="bg-black text-white px-12 py-4 rounded-full text-sm font-bold uppercase tracking-widest">WhatsApp</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center overflow-hidden bg-black text-white">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-black/50 z-10"></div>
+            <img src="https://images.unsplash.com/photo-1590050752117-23a9d7fc20c7?auto=format&fit=crop&q=80&w=2000" class="w-full h-full object-cover opacity-80 animate-zoom" alt="Varanasi Sunrise">
+        </div>
+        <div class="container mx-auto px-6 relative z-20">
+            <div class="max-w-4xl text-center md:text-left mx-auto md:mx-0">
+                <h1 class="text-5xl md:text-[100px] font-display leading-[1] mb-10 animate-reveal-up">Arrival In <span class="italic text-[#D4AF37]">Paradise.</span></h1>
+                <p class="text-lg md:text-xl font-light text-white/70 max-w-xl mb-14 leading-relaxed animate-reveal-up">
+                    Experience the soul of Kashi in premium comfort. Punctual, safe, and professional travel solutions for pilgrims and executives.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center md:justify-start">
+                    <a href="https://wa.me/917266010969?text=Hello%20Saksham%20Travels,%20I'd%20like%20to%20book%20a%20ride." class="bg-[#D4AF37] hover:bg-white hover:text-black text-white px-12 py-5 text-[10px] font-bold uppercase tracking-[0.3em] transition-all text-center">Book via WhatsApp</a>
+                    <a href="#fleet" class="border border-white/20 hover:border-white text-white px-12 py-5 text-[10px] font-bold uppercase tracking-[0.3em] transition-all text-center">Explore Fleet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="ghats" class="py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-24">
+                <span class="text-[#D4AF37] text-xs font-bold uppercase tracking-[0.4em] mb-6 block">Kashi Vignettes</span>
+                <h2 class="text-5xl font-display text-black">A City Beyond Time</h2>
+                <div class="w-16 h-px bg-[#D4AF37] mx-auto mt-8"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="relative h-[450px] overflow-hidden rounded-sm group">
+                    <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Ganga Aarti">
+                    <div class="absolute bottom-10 left-10 text-white"><h3 class="text-2xl font-display">Ganga Aarti</h3></div>
+                </div>
+                <div class="relative h-[450px] overflow-hidden rounded-sm group">
+                    <img src="https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Blue Ghats">
+                    <div class="absolute bottom-10 left-10 text-white"><h3 class="text-2xl font-display">Sacred Ghats</h3></div>
+                </div>
+                <div class="relative h-[450px] overflow-hidden rounded-sm group">
+                    <img src="https://images.unsplash.com/photo-1628114251213-9a3b6f001718?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Sarnath">
+                    <div class="absolute bottom-10 left-10 text-white"><h3 class="text-2xl font-display">Sarnath Stupa</h3></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="fleet" class="py-32 bg-[#FAF9F6]">
+        <div class="container mx-auto px-6 text-center">
+            <span class="text-[#D4AF37] text-xs font-bold uppercase tracking-[0.4em] mb-4 block">Our Fleet</span>
+            <h2 class="text-5xl font-display text-black mb-24 uppercase tracking-tighter">Executive Chariots</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Sedan -->
+                <div class="bg-white p-12 text-left shadow-sm border border-gray-100 hover:border-[#D4AF37] transition-all">
+                    <img src="https://images.unsplash.com/photo-1662496739822-26d0e657c919?auto=format&fit=crop&q=80&w=800" class="w-full h-56 object-cover mb-8" alt="Dzire">
+                    <span class="text-[#D4AF37] text-[10px] font-bold uppercase tracking-widest">Maruti Swift Dzire</span>
+                    <h3 class="text-3xl font-display my-4">Luxury Sedan</h3>
+                    <div class="flex justify-between items-center mt-8">
+                        <span class="text-gray-400 text-xs">Starts ₹2,000</span>
+                        <a href="https://wa.me/917266010969?text=I'd%20like%20to%20book%20a%20Sedan." class="font-bold text-[10px] uppercase tracking-widest border-b border-black">Book Ride</a>
+                    </div>
+                </div>
+                <!-- SUV -->
+                <div class="bg-white p-12 text-left shadow-sm border border-gray-100 hover:border-[#D4AF37] transition-all">
+                    <img src="https://images.unsplash.com/photo-1596541223130-5d31a73fb6c6?auto=format&fit=crop&q=80&w=800" class="w-full h-56 object-cover mb-8" alt="Ertiga">
+                    <span class="text-[#D4AF37] text-[10px] font-bold uppercase tracking-widest">Maruti Ertiga</span>
+                    <h3 class="text-3xl font-display my-4">Executive SUV</h3>
+                    <div class="flex justify-between items-center mt-8">
+                        <span class="text-gray-400 text-xs">Starts ₹3,000</span>
+                        <a href="https://wa.me/917266010969?text=I'd%20like%20to%20book%20an%20SUV." class="font-bold text-[10px] uppercase tracking-widest border-b border-black">Book Ride</a>
+                    </div>
+                </div>
+                <!-- Premium -->
+                <div class="bg-white p-12 text-left shadow-sm border border-gray-100 hover:border-[#D4AF37] transition-all">
+                    <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800" class="w-full h-56 object-cover mb-8" alt="Innova">
+                    <span class="text-[#D4AF37] text-[10px] font-bold uppercase tracking-widest">Innova Crysta</span>
+                    <h3 class="text-3xl font-display my-4">Premium Gold</h3>
+                    <div class="flex justify-between items-center mt-8">
+                        <span class="text-gray-400 text-xs">Starts ₹4,500</span>
+                        <a href="https://wa.me/917266010969?text=I'd%20like%20to%20book%20an%20Innova%20Crysta." class="font-bold text-[10px] uppercase tracking-widest border-b border-black">Book Ride</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-40 bg-white">
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20">
+            <div>
+                <h2 class="text-6xl font-display mb-12">Connect With <br>Our Team.</h2>
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="text-[10px] uppercase tracking-[0.4em] text-gray-300 mb-2">Primary Line</h4>
+                        <a href="tel:917266010969" class="text-3xl font-display hover:text-[#D4AF37] transition-all">+91 72660 10969</a>
+                    </div>
+                    <div>
+                        <h4 class="text-[10px] uppercase tracking-[0.4em] text-gray-300 mb-2">Secondary Line</h4>
+                        <a href="tel:919451797977" class="text-3xl font-display hover:text-[#D4AF37] transition-all">+91 94517 97977</a>
+                    </div>
+                    <div>
+                        <h4 class="text-[10px] uppercase tracking-[0.4em] text-gray-300 mb-2">Concierge</h4>
+                        <p class="text-2xl font-display">sakshamtravels139@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#FAF9F6] p-12 rounded-sm border border-gray-100">
+                <div class="space-y-8">
+                    <input type="text" id="fm-name" placeholder="Full Name" class="w-full bg-transparent border-b border-gray-200 py-4 font-display text-xl outline-none focus:border-[#D4AF37]">
+                    <select id="fm-service" class="w-full bg-transparent border-b border-gray-200 py-4 font-display text-xl outline-none focus:border-[#D4AF37]">
+                        <option>Airport Pick/Drop</option>
+                        <option>Ghat & Aarti Tour</option>
+                        <option>Ayodhya Outstation</option>
+                    </select>
+                    <button onclick="sendMsg()" class="w-full bg-black text-white py-6 text-[10px] font-bold uppercase tracking-[0.4em] hover:bg-[#D4AF37] transition-all">Request Reservation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-24 text-center">
+        <span class="text-2xl font-display font-bold uppercase tracking-widest">Saksham <span class="text-[#D4AF37]">Travels</span></span>
+        <p class="text-white/30 text-[9px] uppercase tracking-[0.4em] mt-8">&copy; 2024 Varanasi, Uttar Pradesh. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Logic
+        window.onscroll = function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white/95', 'text-black', 'shadow-sm', 'py-4');
+                nav.classList.remove('text-white', 'bg-transparent', 'py-8');
+            } else {
+                nav.classList.remove('bg-white/95', 'text-black', 'shadow-sm', 'py-4');
+                nav.classList.add('text-white', 'bg-transparent', 'py-8');
+            }
+        };
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        }
+
+        // WhatsApp Form Logic
+        function sendMsg() {
+            const name = document.getElementById('fm-name').value;
+            const service = document.getElementById('fm-service').value;
+            const msg = `Hello, I am ${name}. I would like to book the ${service} service with Saksham Travels.`;
+            window.open(`https://wa.me/917266010969?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
+
+
